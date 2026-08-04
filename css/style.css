@@ -1,0 +1,1094 @@
+:root{
+    --theme:#ff8300;
+    --color1:white;
+    --back1:black;
+    --word:#ccc;
+    --back2:#1e1d1d;
+    --info:#666;
+}
+.logo-img h2 strong{
+    font-weight: 600;
+}
+.logo-img h2{
+    font-size: 1.7rem;
+    padding-left: 10px;
+    padding-top: 5px;
+}
+.list-nav{
+    width: 100%;
+    
+}
+.list-btn{
+    background: var(--theme);
+    border-radius: 5px;
+    padding: 0px 9px;
+    margin-left: 200px;
+    border-color: var(--theme);
+}
+.search{
+    padding:0px 9px;
+    background: transparent;
+    border-color:transparent;
+}
+.bi-list{
+    font-size: 1.4rem;
+    color: var(--color1);
+}
+.bi-search{
+    font-size: 1.2rem;
+
+} 
+.drawer{
+    list-style: none;
+    padding-left: 0;
+}
+.drawer a{
+    text-decoration: none;
+    color:var(--word) ;
+}
+.drawer a:hover{
+    color: var(--theme);
+}
+.drawer li{
+    margin-bottom: 10px;
+}
+.events{
+    background-color:var(--back1) ;
+    padding-bottom: 120px;
+}
+.shows{
+    background: var(--theme);
+    width: 90%;
+    margin: auto;
+}
+.shows-des{
+    margin: auto;
+    width: 90%;
+    padding:55px 20px ;
+    color: var(--color1);
+}
+.shows-des div{
+    line-height: 8px;
+    margin-bottom: 20px;
+}
+.shows-des span{
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+.shows-des p{
+    font-weight: 100;
+    line-height: 23px;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+.btn-one{
+    padding: 8px 10px;
+    background: transparent;
+    color: var(--color1);
+    border-color: var(--color1);
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+.btn-one:hover{
+    background: var(--color1);
+    color:black;
+}
+.inside{
+    width: 75%;
+  margin: auto;
+  background: #333;
+  color: white;
+}
+.in{
+    width: 80%;
+    margin: auto;
+    padding: 30px 10px;
+}
+.in h4{
+    text-transform: capitalize;
+    font-weight: 600;
+}
+.in span{
+    color: var(--word);
+}
+.location{
+    color: var(--word);
+    margin-top: 20px;
+}
+.location div{
+    display: flex;
+    gap: 15px;
+}
+.ticket{
+    background:var(--theme) ;
+    color:var(--color1) ;
+    text-transform: uppercase;
+    padding: 11px 10px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: var(--theme);
+    margin-bottom: 20px;
+}
+.ticket:hover{
+    background: var(--color1);
+    color: black;
+}
+.inside img{
+    width: 100%;
+}
+.clip-show{
+    clip-path: polygon(0 17%, 0% 100%, 100% 100%);
+    background: var(--color1);
+
+}
+.line-show{
+    width: 100%;
+    height: 1px;
+    background: var(--color1);
+}
+.img{
+    background: url(https://pro-theme.com/html/sokolcov/bikers-club/images/backgrounds/club-home.png),no-repeat;
+    background-position: center;
+    background-size: auto;
+    /* padding-bottom: 100px; */
+}
+.description h2{
+    color: var(--color1);
+    margin-left: 15px;
+    width: 50%;
+    font-size: 1.9rem;
+    font-weight: 300;
+}
+.description h2 strong{
+    font-weight: 600;
+}
+.line-two{
+    
+    background: linear-gradient(90deg, rgba(255, 131, 0, 1) 50%, rgba(255, 255, 255, 1) 50%);
+    height: 3px;
+    width: 100px;
+    margin-left: 15px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+.description p{
+    color: var(--word);
+    width: 90%;
+    margin: auto;
+    font-size: 1.3rem;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+/* .blurr{
+     background: url(https://pro-theme.com/html/sokolcov/bikers-club/images/backgrounds/club-home.png),no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-bottom: 100px;
+} */
+.pics{
+    display: flex;
+}
+.pic-one{
+    display: flex;
+}
+.pic-one img{
+    width: 100%;
+}
+.info{
+    background: var(--back1);
+    padding-bottom: 100px;
+    padding-top: 100px;
+}
+.top h2{
+    color: var(--color1);
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+.top h2 strong{
+    font-weight: 700;
+}
+.top p{
+    color: var(--info);
+    margin-bottom: 50px;
+}
+.read{
+    background: transparent;
+    color: var(--color1);
+    padding: 10px 14px;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border-color: var(--color1);
+    margin-bottom: 30px;
+}
+.read:hover{
+    background: var(--theme);
+    border-color: var(--theme);
+}
+.icons{
+    background: var(--back1);
+}
+.three{
+    width: 190px;
+    height: 4px;
+    background: #FFF;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 35%, rgba(181, 181, 181, 1) 36%);
+    margin:20px 0;
+}
+.icon-one{
+    color: var(--color1);
+    margin-bottom: 50px;
+}
+.max{
+    font-size: 2.6rem;
+}
+.icon-one h2{
+    font-size: 2.3rem;
+    color: var(--theme);
+    font-weight: 600;
+}
+.icon-one h3{
+    font-weight: 200;
+    text-transform: capitalize;
+}
+.back{
+    background: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url(../images/background/home-reviews.jpg),no-repeat;
+    width: 100%;
+    /* background-position:center; */
+    background-size: cover;
+    padding-bottom: 170px;
+    padding-top: 100px;
+}
+.reviews{
+    width: 89%;
+}
+.rev-slides{
+    width: 80%;
+  margin: auto;
+  
+}
+.done img{
+    border-radius: 60px;
+    width: 45%;
+    margin-bottom: 30px;
+}
+.done p{
+    color: var(--word);
+    margin-bottom: 20px;
+}
+.done h4{
+    color: var(--color1);
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.done span{
+    color: var(--word);
+    text-transform: capitalize;
+}
+.services{
+    background: var(--back2);
+}
+.poster-bike img{
+    width: 100%;
+}
+.para{
+    width: 90%;
+    margin: auto;
+    padding-top: 90px;
+}
+.para h1{
+    font-weight: 300;
+    color: var(--color1);
+    
+}
+.para h1 strong{
+    font-weight: 600;
+}
+.para p{
+    color: var(--color1);
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-bottom: 70px;
+}
+.comb{
+    background: linear-gradient(90deg, rgba(255, 131, 0, 1) 50%, rgba(255, 255, 255, 1) 50%);
+    width: 90px;
+    height: 4px;
+    margin: 30px 0px 40px 0;
+}
+.poster-des{
+    padding-bottom: 60px;
+    width: 100%;
+    margin-top: 40px;
+}
+.accordion-item:first-of-type > .accordion-header .accordion-button {
+  border-top-left-radius: var(--bs-accordion-inner-border-radius);
+  border-top-right-radius: var(--bs-accordion-inner-border-radius);
+}
+.accordion-button:not(.collapsed) {
+  color: var(--bs-accordion-active-color);
+  background-color: var(--bs-accordion-active-bg);
+  box-shadow: inset 0 calc(-1 * var(--bs-accordion-border-width)) 0 var(--bs-accordion-border-color);
+}
+
+.accordion-button {
+  color: white;
+  background: transparent;
+
+    background-color: transparent;
+
+}
+.accordion{
+    --bs-accordion-bg: white;
+    --bs-accordion-active-color:var(--theme);
+    --bs-accordion-active-bg:transparent;
+    border-bottom:1px solid var(--back2);
+}
+.accordion-item{
+    background: transparent;
+    border-color: transparent;
+    
+}
+.accordion-button{
+    background: transparent;
+    
+}
+.accordion-button::after{
+    background: transparent;
+}
+.accordion-button:focus{
+    box-shadow: none;
+}
+.accordion-item:hover{
+    background-color: transparent;
+}
+.accordion-body{
+    color:var(--word);
+}
+.accordion-collapse-collapse-show{
+    background: transparent;
+}
+.accordion-header{
+    border-bottom:1px solid var(--word) ;
+}
+.listing{
+    background:linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.8)),url(https://pro-theme.com/html/sokolcov/bikers-club/images/backgrounds/listings-home.jpg),no-repeat;
+    height: auto;
+    padding: 100px 0 150px 0;
+}
+.short-list h1{
+    font-size: 2rem;
+    font-weight: 300;
+}
+.short-list h1 strong{
+    font-weight: 700;
+}
+.set-btn{
+    background:transparent;
+    color:var(--color1) ;
+    padding: 11px 22px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    border:1px solid var(--info);
+    font-weight: 600;
+}
+.set-btn:hover{
+    background: var(--theme);
+    border: 1px solid var(--theme);
+}
+.name-btn{
+    background: var(--theme);
+    color:var(--color1) ;
+    padding: 11px 13px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    border: 1px solid var(--theme);
+    margin-bottom: 40px;
+    font-weight: 600;
+
+}
+.list-des p{
+    color: var(--color1);
+    font-size: 1.3rem;
+    font-weight: 300;
+    margin-bottom: 70px;
+}
+.set-pics img{
+   margin-left: 15px;
+}
+.clip{
+    clip-path: polygon(0 0, 0% 100%, 100% 100%);
+    width: 5%;
+  height: 14px;
+  background: orange;
+  margin-left: 15px;
+}
+.orange{
+    width: 90%;
+    height: 2px;
+    background-color: rgb(243, 130, 8);
+  margin-left: 15px;
+  margin-bottom: 20px;
+}
+.set-pics h4{
+    margin-left: 15px;
+    color: var(--color1);
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 10px;
+}
+.blog{
+    background: var(--theme);
+}
+.color h1{
+    color: var(--color1);
+    padding:20px 0 25px 0 ;
+    font-weight: 200;
+    font-size: 1.8rem;
+}
+.color h1 strong{
+    font-weight: 700;
+}
+.color{
+    width: 90%;
+    margin: auto;
+}
+.white{
+    background: var(--color1);
+    width: 15%;
+    height: 3px;
+    margin-bottom: 30px;
+}
+.color p{
+    color: var(--color1);
+    font-weight: 200;
+    margin-bottom: 50px;
+}
+.blog-btn{
+    padding: 7px 12px;
+    background: transparent;
+    color: var(--color1);
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border: 1px solid var(--color1);
+    margin-bottom: 30px;
+}
+.blog-btn:hover{
+    background: var(--color1);
+    color: var(--back1);
+}
+.plus img{
+    width: 100%;
+}
+.trust{
+    background: var(--back2);
+}
+.some{
+    width: 90%;
+    margin: auto;
+    padding-top: 90px;
+}
+.some h1{
+    color: var(--color1);
+    text-align: center;
+    font-weight: 200;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.some h1 strong{
+    width: 100%;
+    display: flex;
+    font-weight: 700;
+    justify-content: center;
+}
+.two-comb{
+    display: flex;
+    justify-content: center;
+}
+.comb-two{
+    background: linear-gradient(90deg, rgba(255, 131, 0, 1) 50%, rgba(255, 255, 255, 1) 50%);
+    width: 110px;
+    height: 4px;
+    margin-bottom: 50px ;
+}
+.some p{
+    color: var(--color1);
+    font-weight: 200;
+    text-align: center;
+    width: 90%;
+    margin: auto;
+}
+.partners{
+    width: 100%;
+}
+.skip{
+    background-color: var(--color1);
+    padding:5px 0 50px 0 ;
+    /* width: 70%; */
+    margin: auto;
+}
+.brands{
+    margin:50px 0;
+    text-align: center;
+}
+.sign-up{
+    background: var(--back2);
+}
+.sub{
+    width: 90%;
+    margin: auto;
+}
+.sub h1{
+    color: var(--color1);
+    font-weight: 100;
+    font-size: 1.8rem;
+    padding-bottom: 40px;
+}
+.bi-envelope{
+    color: var(--theme);
+    display: block;
+}
+.sub strong{
+    display: block;
+    font-weight: 600;
+}
+.sub p{
+    color: var(--word);
+    font-weight: 200;
+    margin-bottom: 40px;
+}
+.inputs input{
+    background:transparent;
+    color: var(--color1);
+    border: transparent;
+    border-bottom: 1px solid var(--word);
+    display: block;
+    margin-bottom: 20px;
+    width: 90%;
+}
+.inputs{
+    width: 90%;
+    margin: auto;
+}
+.sub-btn{
+    background: var(--theme);
+    color: var(--color1);
+    padding: 10px 40px;
+    text-transform: uppercase;
+    font-weight: 400;
+    font-size: 0.9rem;
+    margin-bottom: 150px;
+}
+.sub-btn:hover{
+    background: var(--color1);
+    color: var(--back1);
+}
+.sticker{
+    background: var(--back1);
+    padding: 40px;
+}
+.two-nav a{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--color1);
+    gap: 10px;
+}
+.two-nav a h2{
+    font-weight: 200;
+    font-size: 1.9rem;
+}
+.two-nav a h2 strong{
+    font-weight: 700;
+}
+.social{
+    text-align: center;
+}
+.social button{
+    margin-right:10px ;
+    margin-top: 20px;
+    padding: 3px 5px;
+    background:transparent;
+    border: 1px solid var(--info);
+}
+.social button i{
+    color: var(--color1);
+}
+.footer-img{
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(https://pro-theme.com/html/sokolcov/bikers-club/images/backgrounds/footer.jpg),no-repeat;
+    background-size: cover;
+}
+.all{
+    width: 90%;
+    margin: auto;
+    padding: 60px 0 40px 0;
+}
+.header{
+    color: var(--color1);
+    text-transform: uppercase;
+    font-size: 1rem;
+    margin-bottom: 40px;
+}
+.about-club p{
+    color: var(--word);
+    font-weight: 100;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+.chase{
+    text-transform: uppercase;
+    background: var(--theme);
+    color: var(--color1);
+    font-weight: 400;
+    font-size: 0.8rem;
+    padding: 8px 15px;
+    border: 1px solid var(--theme);
+    margin-bottom: 60px;
+}
+.chase:hover{
+    background: var(--color1);
+    color: var(--back1);
+    border: 1px solid var(--color1);
+}
+.race{
+    margin-bottom: 100px;
+}
+.race-one{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--word);
+}
+.race-one h3{
+    font-size: 1rem;
+    color: var(--word);
+    font-weight: 400;
+    text-transform: capitalize;
+    margin-bottom: 0;
+}
+.race-one span{
+    font-family: italic;
+    color: var(--info);
+    font-weight: 100;
+    font-size: 0.9rem;
+}
+.race-one a{
+    text-decoration: none;
+    color: var(--color1);
+    box-sizing: border-box;
+    border: 1px solid var(--info);
+    padding: 8px 16px;
+    background: var(--info);
+}
+.col-4{
+   margin-bottom: 20px;
+}
+.feed{
+    margin-bottom: 100px;
+}
+.address h3{
+    font-size: 1.7rem;
+    color: var(--color1);
+    margin-bottom: 35px;
+}
+.address h4{
+    color: var(--color1);
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+address{
+    color: var(--info);
+    font-weight: 100;
+    font-size: 0.9rem;
+    width: 70%;
+}
+.address span{
+    color: var(--info);
+}
+.address{
+    padding-bottom: 160px;
+}
+.copyrights{
+    background: var(--back2);
+    padding: 20px 10px;
+    font-size: 0.9rem;
+}
+.copyrights p{
+    font-weight: 200;
+    color: var(--word);
+}
+.copyrights p strong{
+    font-weight: 600;
+    color: var(--color1);
+}
+
+
+@media (min-width:768px){
+    .one{
+        background-color: var(--back1);
+    }
+    .logo div{
+        padding: 30px 0;
+        color: var(--color1);
+    }
+    .order a{
+        text-decoration: none;
+        color: white;
+        text-transform: uppercase;
+        font-size: 0.9rem;
+    }
+    .order li{
+        list-style: none;
+    }
+    .order{
+        width: 95%;
+        padding-bottom: 40px;
+        padding-top: 20px;
+        justify-content: space-between;
+    }
+    .detail-one{
+    background: url(../images/background/slider2.jpg),no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 50px 0 50px 0;
+    }
+    .detail-two{
+    background: url(../images/background/slider6.jpg),no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 50px 0 100px 0;
+    }
+    .detail-three{
+    background: url(../images/background/slider8.jpg),no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 50px 0 100px 0;
+    }
+    .detail-four{
+    background: url(../images/background/slider10.jpg),no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding: 50px 0 100px 0;
+    }
+    .detail-des{
+        width:70% ;
+        margin: auto;
+        padding: 40px 60px;
+        
+    }
+    .detail-des span{
+        color: var(--color1);
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+
+    }
+    .detail-des h2{
+        font-size:2.6rem ;
+        text-transform: uppercase;
+        padding: 15px 0;
+        color: var(--color1);
+        font-weight: 600;
+    }
+    .line{
+        background: linear-gradient(90deg, rgba(255, 131, 0, 1) 50%, rgba(255, 255, 255, 1) 50%);
+        width: 160px;
+        height: 4px;
+        margin-bottom: 20px;
+    }
+    .detail-des p{
+        color: var(--color1);
+        font-weight: 300;
+        font-size: 1.3rem;
+    }
+    .btn{
+        color: var(--color1);
+        background:transparent;
+        border: 1px solid var(--color1);
+        border-radius: 0px;
+        text-transform: uppercase;
+        padding: 8px 16px;
+    }
+    .btn:hover{
+        background: var(--theme);
+        border: 1px solid var(--theme);
+        color: var(--color1);
+    }
+    .shows-des{
+        width: 55%;
+        margin: 0;
+    }
+    .inside img{
+        width: 60%;
+        height: 160px;
+    }
+    .img{
+        background: url(https://pro-theme.com/html/sokolcov/bikers-club/images/backgrounds/club-home.png),no-repeat;
+        background-position: center;
+        background-size:auto;
+    }
+    .blurr{
+        padding-top: 40px;
+    }
+    .description p{
+        width: 95%;
+        padding-bottom: 80px;
+    }
+    .const{
+        padding-top: 70px ;
+    }
+    .top{
+        width: 60%;
+    }
+    .icon-one{
+        width: 50%;
+    }
+    .three{
+        width:240px ;
+    }
+    .icons{
+        padding-bottom: 190px;
+    }
+    .rev-slides{
+        width: 90%;
+    }
+    .reviews{
+        width: 96%;
+    }
+    .done img{
+        width: 20%;
+        border-radius:70px ;
+    }
+    .done p{
+        font-size: 1.1rem;
+        font-weight: 200;
+        
+    }
+    .poster-des{
+        width: 60%;
+        margin-top: 0;
+    }
+    .accordion-item{
+        border-bottom:1px solid black !important;
+        border-top:1px solid black !important;
+        border-radius:0px !important;
+        padding-bottom: 10px;
+        padding-top: 10px;
+    }
+    .name-btn{
+        padding:9px 15px;
+    }
+    .set-btn{
+        padding:9px 25px;
+    }
+    .short-list h1 {
+        font-size: 2.3rem;
+        font-weight: 300;
+    }
+    .comb{
+        margin: 10px 0 40px 0;
+        width: 110px;
+    }
+    .set-one{
+        width:42.333%;
+    }
+    .set-two{
+        width:42.333%;
+    }
+    .set-three{
+        width:42.333%;
+    }
+    .set-four{
+        width:42.333%;
+    }
+    .color{
+        margin: 0px 85px;
+        width: 82%;
+    }
+    .some h1 strong{
+        display: inline;
+    }
+    .some h1{
+        font-size: 2.4rem;
+    }
+    .some p{
+        width: 100%;
+        margin-bottom: 50px;
+    }
+    .skip{
+        width: 97%;
+        margin-bottom: 60px;
+    }
+    .brands{
+        margin: 20px 0;
+    }
+    .partners{
+        padding: 10px 0;
+    }
+    .brand-line{
+        height: 1px;
+        background-color:var(--info);
+    }
+    .letter{
+        padding-top: 60px;
+    }
+    .sub strong{
+        display:inline;
+    }
+    .bi-envelope{
+        display:inline;
+        margin-right: 10px;
+    }
+    .sub h1{
+        font-size: 2.1rem;
+    }
+    .inputs input{
+        width: 60%;
+    }
+    .sub-btn{
+        margin-bottom: 20px;
+    }
+    .sign-up{
+        padding-bottom: 160px;
+    }
+    .about-club{
+        width: 90%;
+    }
+    .up{
+        width: 90%;
+    }
+    .flickr{
+        width: 90%;
+    }
+    .address{
+        width: 90%;
+    }
+    .copyrights{
+        text-align: center;
+    }
+
+}
+
+@media (min-width:992px){
+    .nav{
+        width: 95%;
+        
+    }
+    .order{
+        align-items: center;
+        padding-bottom: 10px;
+    }
+    .inside img{
+        width: 80%;
+        height: 200px;
+    }
+    .in{
+        padding: 10px 10px;
+    }
+    .shows-des{
+        width: 40%;
+        
+    }
+    .events{
+        padding: 0;
+    }
+    .blurr{
+        padding-top:0 ;
+        padding-bottom: 0;
+    }
+    .description h2{
+        font-size: 2.2rem;
+        padding-top: 40px;
+
+    }
+    .description p{
+        padding-bottom: 0;
+        margin-bottom: 0;
+    }
+    .line-two{
+        height: 4px;
+    }
+    .icon-one{
+        width: 20%;
+    }
+    .three{
+        width: 120px;
+    }
+    .icon-one h3{
+        font-size: 1.6rem;
+    }
+    .icons{
+        padding-bottom: 80px;
+    }
+    .poster-bike{
+        width: 100%;
+    }
+    .services{
+        padding-bottom: 40px;
+    }
+    .set-one{
+        width: 25%;
+    }
+    .set-pics img{
+       width: 100%; 
+    }
+    .set-two{
+        width: 25%;
+    }
+    .set-three{
+        width: 25%;
+    }
+    .set-four{
+        width: 25%;
+    }
+    .space{
+        justify-content: center;
+    }
+    .sub{
+        width: 60%;
+    }
+    .inputs{
+        width: 60%;
+    }
+    .letter{
+        width: 87%;
+        margin: auto;
+        gap: 20px;
+    }
+    .all{
+        width: 95%;
+        gap: 20px;
+    }
+    .all-one{
+        width: 80%;
+    }
+    .all-two{
+        width: 80%;
+    }
+}
+
+@media (min-width:1200px){
+    .one-same{
+        background: transparent;
+        display: flex;
+    }
+    .detail-one{
+        height: 600px;
+    }
+    .detail-two{
+        height: 600px;
+    }
+    .detail-three{
+        height: 600px;
+    }
+    .detail-four{
+        height: 600px;
+    }
+}

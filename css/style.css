@@ -531,6 +531,9 @@
     /* width: 70%; */
     margin: auto;
 }
+.row{
+    --bs-gutter-x: 0 !important;
+}
 .brands{
     margin:50px 0;
     text-align: center;
